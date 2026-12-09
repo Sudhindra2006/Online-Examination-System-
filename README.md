@@ -114,7 +114,6 @@ Describe the steps performed in a UML use case.
 
 
 
-<img width="717" height="727" alt="axct1" src="https://github.com/user-attachments/assets/0736e0d1-2bb5-44ea-b37b-4fc856921cae" />
 <img width="875" height="700" alt="act2" src="https://github.com/user-attachments/assets/4266ba61-1a8a-4d66-a9a4-b62c90c90788" />
 
 
